@@ -1,6 +1,5 @@
-from ArgumentParser import ArgsHandler
-from utilities.ApiHandler import ApiHandler, grizzly_api_key
-
+from grizlly_cli.ArgumentParser import ArgsHandler
+from grizlly_cli.utilities.ApiHandler import ApiHandler, grizzly_api_key
 
 class CommandEngine:
     def __init__(self):

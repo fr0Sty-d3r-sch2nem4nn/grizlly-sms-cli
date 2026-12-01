@@ -1,7 +1,6 @@
 import argparse
 import sys
 
-
 class ArgsHandler:
     def __init__(self):
         self.parser = argparse.ArgumentParser(prog='grizzly-cli', description='A tool for usage of grizzlysms.com in CLI, designed for terminal-adept users who want quick information about the service offered by grizzly-sms')
