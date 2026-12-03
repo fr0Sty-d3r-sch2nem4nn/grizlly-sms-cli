@@ -16,7 +16,6 @@ A cli-tool for generating activation numbers for services, managing the account 
 `grizzly-cli` tool has been build to facilitate browsing for the best deals for the service
 you are interested in. This tool can provide you detailed informations like the vendors offers and amount of phone numbers, which you can then specify while requesting a phone number.
 
-
 ### Installation 
 
 To install the project you have to clone the github repo and run following commands in the command-line
@@ -71,6 +70,8 @@ options:
                         Sends a request for a phone number for specific service.
 ```
 
+**PROJECT IS CURRENTLY UNDER CONSTRUCTION ! THE DOCUMENTATION IS NOT COMPLETE YET.**
+
 ## Donations
 
 If you would like to say a tiny thank you to our work, we would be over the moon if you donate us, below you see the options you could donate us by:
@@ -86,6 +87,14 @@ Bitcoin (BTC):
 
 Solana (SOL):
 `JAGenrdv7JxTLUaBKP77u9mEtpY6iDAYA2aesQTfT2eM`
+
+
+## License
+MIT
+
+## Authors
+[fr0Sty-d3r-sch2nem4nn](https://github.com/fr0Sty-d3r-sch2nem4nn)
+[r4ns0mCaT](https://github.com/r4ns0mCaT)
 
 
 ## License
