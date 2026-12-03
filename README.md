@@ -95,11 +95,3 @@ MIT
 ## Authors
 [fr0Sty-d3r-sch2nem4nn](https://github.com/fr0Sty-d3r-sch2nem4nn)
 [r4ns0mCaT](https://github.com/r4ns0mCaT)
-
-
-## License
-MIT
-
-## Authors
-[fr0Sty-d3r-sch2nem4nn](https://github.com/fr0Sty-d3r-sch2nem4nn)
-[r4ns0mCaT](https://github.com/r4ns0mCaT)
