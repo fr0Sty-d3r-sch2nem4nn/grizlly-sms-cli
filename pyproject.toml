@@ -1,6 +1,6 @@
 [project]
 name = "grizlly-cli"
-version = "0.1.0"
+version = "0.1.5"
 description = "a GrizzlySMS cli-tool for account data display, finding the best deals for services, ordering numbers and checking availability of them."
 authors = [
     { name = "fr0Sty-d3r-sch2nem4nn", email = "fr0Sty_d3r_schneemann@proton.me" },
